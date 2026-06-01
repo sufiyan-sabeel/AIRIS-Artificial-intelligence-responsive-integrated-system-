@@ -1,0 +1,6 @@
+{
+  "name": "AIRIS",
+  "description": "Artificial Intelligence Responsive Integrated System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
